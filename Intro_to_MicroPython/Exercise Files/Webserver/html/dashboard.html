@@ -1,0 +1,37 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+    <head>
+        <title>Pico Server</title>
+        <style>
+            .center{{display:flex;justify-content:center;align-items:center;height:100%;width:100%;}}
+            #panel{{width:160px;margin:0 auto;padding:5px 20px 15px 20px;text-align:center;background-color:#f0f0f0;}}
+            button{{width:100%;margin:2px 0px;padding:5px 10px;border:none;background-color:olive;color:white;}}
+            button:hover{{background-color:red;}}
+            button:active{{background-color:tomato;}}
+        </style>
+    </head>
+    <body>
+        <div class="center">
+        <div id="panel">
+            <h2>Pico Server</br>{ip}</h2>
+            <p>
+                <tt>
+                    {temp}</br>
+                    {humidity}</br>
+                    {switch}
+                </tt>
+            </p>
+            <p>
+                SWITCH</br>
+                <button onclick="window.location='/switch/on'">On</button></br>
+                <button onclick="window.location='/switch/off'">Off</button></br>
+                <button onclick="window.location='/switch/toggle'">Toggle</button>
+            </p>
+            <p>
+                SENSOR</br>
+                <button onclick="window.location='/sensor/update'">Update</button>
+            </p>
+        </div>
+        </div>
+    </body>
+</html>
